@@ -1,8 +1,10 @@
 <?php
 
+namespace PdfContainer\models;
+
 class Task
 {
-    public DateTime $date;
+    public \DateTime $date;
     public SubtaskCollection $subtasks;
     public function __construct()
     {

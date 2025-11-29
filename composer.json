@@ -1,5 +1,11 @@
 {
     "require": {
-        "antradar/gspdf": "^1.0"
+        "antradar/gspdf": "^1.0",
+        "guzzlehttp/guzzle": "^7.10"
+    },
+    "autoload": {
+        "psr-4": {
+            "PdfContainer\\": "src/"
+        }
     }
 }
