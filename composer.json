@@ -1,0 +1,5 @@
+{
+    "require": {
+        "antradar/gspdf": "^1.0"
+    }
+}

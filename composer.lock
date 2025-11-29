@@ -1,0 +1,93 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "93950c8fbe57f5fa268f33c0f74d87de",
+    "packages": [
+        {
+            "name": "antradar/gspdf",
+            "version": "v1.0.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/antradar/gspdf-php.git",
+                "reference": "b48d23ff703bb0aca50ea5688a021965ef47f7a2"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/antradar/gspdf-php/zipball/b48d23ff703bb0aca50ea5688a021965ef47f7a2",
+                "reference": "b48d23ff703bb0aca50ea5688a021965ef47f7a2",
+                "shasum": ""
+            },
+            "require": {
+                "ext-zlib": "*",
+                "php": ">=7.3"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^9.0|^10.0"
+            },
+            "suggest": {
+                "ext-gd": "For image processing (JPEG embedding)",
+                "ext-memcached": "For Memcache storage backend (distributed systems)",
+                "ext-redis": "For Redis storage backend (distributed systems with persistence)"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-main": "1.0-dev"
+                }
+            },
+            "autoload": {
+                "files": [
+                    "src/StreamWriter.php",
+                    "src/ObjectTracker.php",
+                    "src/PageBuilder.php",
+                    "src/GSPDF.php"
+                ],
+                "psr-4": {
+                    "GSPDF\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Schien Dong",
+                    "email": "schien@antradar.com",
+                    "homepage": "https://antradar.com",
+                    "role": "Developer"
+                }
+            ],
+            "description": "High-performance PDF generation library with streaming architecture, O(1) memory usage, and 33-153x faster HTML rendering than TCPDF",
+            "homepage": "https://github.com/antradar/gspdf-php",
+            "keywords": [
+                "barcode",
+                "font-subsetting",
+                "high-performance",
+                "html-to-pdf",
+                "low-memory",
+                "pdf",
+                "pdf-generation",
+                "qr-code",
+                "streaming"
+            ],
+            "support": {
+                "issues": "https://github.com/antradar/gspdf-php/issues",
+                "source": "https://github.com/antradar/gspdf-php"
+            },
+            "time": "2025-11-23T02:12:58+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": [],
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": [],
+    "platform-dev": [],
+    "plugin-api-version": "2.1.0"
+}
